@@ -1,106 +1,309 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hilfe – Math Ace Kids</title>
-  <meta name="description" content="Hilfe und Antworten zu Math Ace Kids: Käufe, Sprache, Lernstand, Erinnerungen und Drucken.">
+  <title>Support – Maths Ace Kids</title>
+  <meta name="description" content="Help and answers for Maths Ace Kids: purchases, language, progress, reminders and printing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="alternate" hreflang="en" href="../support.html">
+  <style>
+/* Maths Ace Kids – website styles (shared by the English and German pages) */
+:root {
+  --chalkboard: #16285c;
+  --chalk: #ffffff;
+  --chalk-soft: #dde3f5;
+  --ink: #1b2a6b;
+  --text: #2d2a32;
+  --muted: #4a5070;
+  --card: #ffffff;
+  --page: #eef1fa;
+  --line: #d8ddee;
+  --amber: #c0622f;
+  --ocean: #2f78b5;
+  --forest: #2e8b5a;
+  --plum: #a83f84;
+  --gold: #b08425;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Quicksand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--page);
+}
+
+a { color: var(--ocean); font-weight: 600; }
+a:hover { color: var(--ink); }
+
+/* header on the chalkboard */
+.site-header {
+  background: var(--chalkboard) url("images/grid.png") center / cover;
+  color: var(--chalk);
+}
+
+.nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+.brand {
+  color: var(--chalk);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  margin-right: auto;
+}
+.nav a.link {
+  color: var(--chalk-soft);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.nav a.link:hover, .nav a.link[aria-current="page"] { color: var(--chalk); text-decoration: underline; }
+.lang {
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  padding: 2px 12px;
+  color: var(--chalk) !important;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 26px 20px 34px;
+}
+.hero h1 {
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.hero p.tagline {
+  font-size: clamp(17px, 2.6vw, 21px);
+  color: var(--chalk-soft);
+  margin: 0 0 22px;
+  max-width: 34em;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  border-radius: 14px;
+}
+.button {
+  display: inline-block;
+  background: var(--chalk);
+  color: var(--chalkboard);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 14px;
+  padding: 12px 20px;
+  margin: 4px 0 22px;
+}
+.button:hover { color: var(--chalkboard); background: var(--chalk-soft); }
+
+/* page content */
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+main.wide { max-width: 980px; }
+
+h1.page-title { color: var(--ink); font-size: clamp(28px, 5vw, 38px); margin: 0 0 6px; }
+.updated { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+h2 { color: var(--ink); font-size: 22px; margin: 32px 0 8px; }
+h3 { color: var(--ink); font-size: 18px; margin: 22px 0 6px; }
+p, li { max-width: 46em; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+
+.box {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.box.summary { border-color: var(--forest); background: #eef8f2; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 18px 0 8px;
+}
+.feature {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  border-top: 6px solid var(--ocean);
+}
+.feature:nth-child(2) { border-top-color: var(--forest); }
+.feature:nth-child(3) { border-top-color: var(--amber); }
+.feature:nth-child(4) { border-top-color: var(--plum); }
+.feature:nth-child(5) { border-top-color: var(--gold); }
+.feature:nth-child(6) { border-top-color: var(--ink); }
+.feature h3 { margin: 0 0 4px; }
+.feature p { margin: 0; color: var(--muted); }
+
+.topics { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.topics li {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+details {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 10px 0;
+}
+summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+details p { margin: 8px 0 2px; }
+
+.email {
+  font-size: 19px;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+/* footer */
+.site-footer {
+  background: var(--chalkboard);
+  color: var(--chalk-soft);
+  font-size: 15px;
+}
+.site-footer .inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+}
+.site-footer a { color: var(--chalk); font-weight: 600; }
+.site-footer .copy { margin-right: auto; }
+
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  .brand { width: 100%; }
+}
+
+</style>
+  <link rel="alternate" hreflang="de" href="de/support.html">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav" aria-label="Hauptmenü">
-      <a class="brand" href="index.html">Math Ace Kids</a>
-      <a class="link" href="index.html">Start</a>
-      <a class="link" href="support.html" aria-current="page">Hilfe</a>
-      <a class="link" href="privacy.html">Datenschutz</a>
-      <a class="link" href="terms.html">Nutzungsbedingungen</a>
-      <a class="lang" href="../support.html" lang="en">English</a>
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Maths Ace Kids</a>
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="support.html" aria-current="page">Support</a>
+      <a class="link" href="privacy.html">Privacy</a>
+      <a class="link" href="terms.html">Terms</a>
+      <a class="lang" href="de/support.html" lang="de">Deutsch</a>
     </nav>
   </header>
 
   <main>
-    <h1 class="page-title">Hilfe</h1>
-    <p class="updated">Wir helfen gern.</p>
+    <h1 class="page-title">Support</h1>
+    <p class="updated">We’re happy to help.</p>
 
     <div class="box">
-      <h3>Kontakt</h3>
-      <p>Schreib uns bei Fragen, Problemen oder Ideen. Wir antworten in der Regel innerhalb von 2 Arbeitstagen.</p>
+      <h3>Contact us</h3>
+      <p>Write to us with questions, problems or ideas. We usually reply within 2 working days.</p>
       <p><a class="email" href="mailto:support.acemath@proton.me">support.acemath@proton.me</a></p>
-      <p>Hilfreich ist, wenn du dein Gerät (zum Beispiel iPhone 15 oder iPad), die iOS-Version und das Problem beschreibst.</p>
+      <p>It helps if you tell us your device (for example iPhone 15 or iPad), the iOS version and what happened.</p>
     </div>
 
-    <h2>Häufige Fragen</h2>
+    <h2>Frequently asked questions</h2>
 
     <details>
-      <summary>Für wen ist Math Ace Kids?</summary>
-      <p>Für Kinder in der 5. und 6. Klasse (etwa 10 bis 12 Jahre), die Mathe üben und sich auf das Gymi oder die Sek vorbereiten wollen. Ältere Kinder können damit gut wiederholen.</p>
+      <summary>Who is Maths Ace Kids for?</summary>
+      <p>Children in Years 5 and 6 (about 9 to 11 years old) who want to practise and get ahead in maths. Older children can use it for revision too.</p>
     </details>
 
     <details>
-      <summary>Wie ändere ich die Sprache?</summary>
-      <p>Tippe oben auf dem Startbildschirm auf das Profilbild, um die Einstellungen zu öffnen. Unter Sprache wählst du Deutsch oder English.</p>
+      <summary>How do I change the language or region?</summary>
+      <p>Tap the profile picture at the top of the start screen to open Settings. Under Language choose English or Deutsch. In English you can also choose the region: UK (pounds) or US · Canada · Australia (dollars).</p>
     </details>
 
     <details>
-      <summary>Wird der Lernstand gespeichert?</summary>
-      <p>Ja, automatisch und auf deinem Gerät. Auch angefangene Selbsttests werden gespeichert, damit dein Kind später weitermachen kann. Der Lernstand wird nicht online gespeichert. Er wird also nicht auf ein neues Gerät übertragen und geht beim Löschen der App verloren.</p>
+      <summary>Is my child’s progress saved?</summary>
+      <p>Yes, automatically, on your device. Unfinished self-tests are saved too, so your child can stop and carry on later. Progress is not stored online, so it does not move to a new device and is removed if the app is deleted.</p>
     </details>
 
     <details>
-      <summary>Wie fange ich wieder von vorne an?</summary>
-      <p>Lösche die App und installiere sie neu. Dabei wird der ganze Lernstand auf dem Gerät gelöscht. Ein Premium-Abo bleibt aktiv – mit „Käufe wiederherstellen“ schaltest du es wieder frei.</p>
+      <summary>How do I start again from the beginning?</summary>
+      <p>Delete the app and install it again. This removes all progress on the device. Any Premium subscription stays active. Use “Restore purchases” to unlock it again.</p>
     </details>
 
     <details>
-      <summary>Wie stelle ich Premium auf einem neuen Gerät wieder her?</summary>
-      <p>Melde dich mit derselben Apple-ID an, öffne in der App die Einstellungen, geh zu Premium und tippe auf „Käufe wiederherstellen“.</p>
+      <summary>How do I restore Premium on a new device?</summary>
+      <p>Sign in with the same Apple ID, open Settings in the app, go to Premium and tap “Restore purchases”.</p>
     </details>
 
     <details>
-      <summary>Wie kündige oder ändere ich ein Abo?</summary>
-      <p>Abos werden von Apple verwaltet. Öffne auf dem iPhone oder iPad Einstellungen → dein Name → Abonnements → Math Ace Kids. Kündige spätestens 24 Stunden vor Ende der laufenden Periode, damit keine weitere Zahlung fällig wird. Du erreichst diese Seite auch über die Premium-Seite in der App.</p>
+      <summary>How do I cancel or change a subscription?</summary>
+      <p>Subscriptions are managed by Apple. On your iPhone or iPad open Settings → your name → Subscriptions → Maths Ace Kids. Cancel at least 24 hours before the end of the current period to avoid being charged again. You can also open this from the Premium page in the app.</p>
     </details>
 
     <details>
-      <summary>Kann ich eine Rückerstattung erhalten?</summary>
-      <p>Rückerstattungen für App-Store-Käufe wickelt Apple ab. Du kannst sie unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> beantragen.</p>
+      <summary>Can I get a refund?</summary>
+      <p>Refunds for App Store purchases are handled by Apple. You can ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details>
-      <summary>Wie funktionieren die täglichen Erinnerungen?</summary>
-      <p>Schalte sie in den Einstellungen ein und wähle eine Uhrzeit. Kommt keine Erinnerung, prüfe in den Einstellungen deines Geräts unter Mitteilungen, ob Math Ace Kids Mitteilungen senden darf.</p>
+      <summary>How do daily reminders work?</summary>
+      <p>Switch them on in Settings and choose a time. If no reminder appears, check that notifications for Maths Ace Kids are allowed in your device’s Settings → Notifications.</p>
     </details>
 
     <details>
-      <summary>Wie drucke ich eine Probeprüfung oder einen Selbsttest?</summary>
-      <p>Tippe auf „Als PDF drucken“ (Probeprüfungen) oder bei einem Selbsttest auf „PDF“. Das PDF öffnet sich im Teilen-Menü. Wähle Drucken oder sichere es in Dateien, um es später zu drucken.</p>
+      <summary>How do I print a practice exam or self-test?</summary>
+      <p>Tap “Print as PDF” (practice exams) or “PDF” on a self-test. The PDF opens in the share sheet. Choose Print, or save it to Files and print it later.</p>
     </details>
 
     <details>
-      <summary>Wie gibt mein Kind Dezimalzahlen und Resultate ein?</summary>
-      <p>Mit dem Zahlenfeld in der App. Dezimalzahlen werden mit Punkt geschrieben, zum Beispiel 3.75. Geldbeträge werden ohne Währungszeichen eingegeben – das € steht schon neben dem Eingabefeld.</p>
+      <summary>How should my child type decimals and answers?</summary>
+      <p>Use the number pad in the app. Decimals are written with a point, for example 3.75. Money answers are typed without the currency sign, which is already shown next to the answer box.</p>
     </details>
 
     <details>
-      <summary>Ich habe einen Fehler in einer Aufgabe gefunden.</summary>
-      <p>Danke! Schick uns bitte das Thema, die Nummer der Karte oder Aufgabe und was falsch aussieht. Wir korrigieren Fehler mit dem nächsten Update.</p>
+      <summary>I found a mistake in a task.</summary>
+      <p>Thank you! Please email us the topic, the card or task number and what looks wrong. We fix mistakes in the next update.</p>
     </details>
 
-    <h2>Mehr Informationen</h2>
-    <p><a href="privacy.html">Datenschutzerklärung</a> · <a href="terms.html">Nutzungsbedingungen</a></p>
+    <h2>More information</h2>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
   </main>
 
   <footer class="site-footer">
     <div class="inner">
-      <span class="copy">© 2026 Math Ace Kids</span>
-      <a href="support.html">Hilfe</a>
-      <a href="privacy.html">Datenschutz</a>
-      <a href="terms.html">Nutzungsbedingungen</a>
+      <span class="copy">© 2026 Maths Ace Kids</span>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
       <a href="mailto:support.acemath@proton.me">support.acemath@proton.me</a>
     </div>
   </footer>

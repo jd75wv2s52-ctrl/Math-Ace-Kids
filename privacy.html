@@ -1,109 +1,318 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datenschutzerklärung – Math Ace Kids</title>
-  <meta name="description" content="So geht Math Ace Kids mit Daten um: keine Konten, keine Werbung, kein Tracking. Der Lernstand bleibt auf deinem Gerät.">
+  <title>Privacy Policy – Maths Ace Kids</title>
+  <meta name="description" content="How Maths Ace Kids handles your data: no accounts, no adverts, no tracking. Progress stays on your device.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="alternate" hreflang="en" href="../privacy.html">
+  <style>
+/* Maths Ace Kids – website styles (shared by the English and German pages) */
+:root {
+  --chalkboard: #16285c;
+  --chalk: #ffffff;
+  --chalk-soft: #dde3f5;
+  --ink: #1b2a6b;
+  --text: #2d2a32;
+  --muted: #4a5070;
+  --card: #ffffff;
+  --page: #eef1fa;
+  --line: #d8ddee;
+  --amber: #c0622f;
+  --ocean: #2f78b5;
+  --forest: #2e8b5a;
+  --plum: #a83f84;
+  --gold: #b08425;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Quicksand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--page);
+}
+
+a { color: var(--ocean); font-weight: 600; }
+a:hover { color: var(--ink); }
+
+/* header on the chalkboard */
+.site-header {
+  background: var(--chalkboard) url("images/grid.png") center / cover;
+  color: var(--chalk);
+}
+
+.nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+.brand {
+  color: var(--chalk);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  margin-right: auto;
+}
+.nav a.link {
+  color: var(--chalk-soft);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.nav a.link:hover, .nav a.link[aria-current="page"] { color: var(--chalk); text-decoration: underline; }
+.lang {
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  padding: 2px 12px;
+  color: var(--chalk) !important;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 26px 20px 34px;
+}
+.hero h1 {
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.hero p.tagline {
+  font-size: clamp(17px, 2.6vw, 21px);
+  color: var(--chalk-soft);
+  margin: 0 0 22px;
+  max-width: 34em;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  border-radius: 14px;
+}
+.button {
+  display: inline-block;
+  background: var(--chalk);
+  color: var(--chalkboard);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 14px;
+  padding: 12px 20px;
+  margin: 4px 0 22px;
+}
+.button:hover { color: var(--chalkboard); background: var(--chalk-soft); }
+
+/* page content */
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+main.wide { max-width: 980px; }
+
+h1.page-title { color: var(--ink); font-size: clamp(28px, 5vw, 38px); margin: 0 0 6px; }
+.updated { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+h2 { color: var(--ink); font-size: 22px; margin: 32px 0 8px; }
+h3 { color: var(--ink); font-size: 18px; margin: 22px 0 6px; }
+p, li { max-width: 46em; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+
+.box {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.box.summary { border-color: var(--forest); background: #eef8f2; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 18px 0 8px;
+}
+.feature {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  border-top: 6px solid var(--ocean);
+}
+.feature:nth-child(2) { border-top-color: var(--forest); }
+.feature:nth-child(3) { border-top-color: var(--amber); }
+.feature:nth-child(4) { border-top-color: var(--plum); }
+.feature:nth-child(5) { border-top-color: var(--gold); }
+.feature:nth-child(6) { border-top-color: var(--ink); }
+.feature h3 { margin: 0 0 4px; }
+.feature p { margin: 0; color: var(--muted); }
+
+.topics { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.topics li {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+details {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 10px 0;
+}
+summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+details p { margin: 8px 0 2px; }
+
+.email {
+  font-size: 19px;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+/* footer */
+.site-footer {
+  background: var(--chalkboard);
+  color: var(--chalk-soft);
+  font-size: 15px;
+}
+.site-footer .inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+}
+.site-footer a { color: var(--chalk); font-weight: 600; }
+.site-footer .copy { margin-right: auto; }
+
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  .brand { width: 100%; }
+}
+
+</style>
+  <link rel="alternate" hreflang="de" href="de/privacy.html">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav" aria-label="Hauptmenü">
-      <a class="brand" href="index.html">Math Ace Kids</a>
-      <a class="link" href="index.html">Start</a>
-      <a class="link" href="support.html">Hilfe</a>
-      <a class="link" href="privacy.html" aria-current="page">Datenschutz</a>
-      <a class="link" href="terms.html">Nutzungsbedingungen</a>
-      <a class="lang" href="../privacy.html" lang="en">English</a>
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Maths Ace Kids</a>
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="support.html">Support</a>
+      <a class="link" href="privacy.html" aria-current="page">Privacy</a>
+      <a class="link" href="terms.html">Terms</a>
+      <a class="lang" href="de/privacy.html" lang="de">Deutsch</a>
     </nav>
   </header>
 
   <main>
-    <h1 class="page-title">Datenschutzerklärung</h1>
-    <p class="updated">Stand: 30. November 2026</p>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="updated">Last updated: 30 November 2026</p>
 
     <div class="box summary">
-      <h3>Kurz gesagt</h3>
+      <h3>In short</h3>
       <ul>
-        <li>Math Ace Kids hat <strong>keine Konten, keine Werbung, keine Analyse-Tools und kein Tracking</strong>.</li>
-        <li>Lernstand, Vorname und Profilbild deines Kindes werden <strong>nur auf deinem Gerät</strong> gespeichert. Wir sehen sie nie.</li>
-        <li>Wenn du Premium kaufst, wickelt Apple die Zahlung ab. Wir nutzen RevenueCat, um zu prüfen, ob ein Abo aktiv ist. RevenueCat erhält nur eine anonyme Kennung, keinen Namen und keine E-Mail-Adresse.</li>
-        <li>Wir verkaufen keine persönlichen Daten und geben sie nicht weiter.</li>
+        <li>Maths Ace Kids has <strong>no accounts, no adverts, no analytics and no tracking</strong>.</li>
+        <li>Your child’s progress, name and profile picture are stored <strong>only on your device</strong>. We never see them.</li>
+        <li>If you buy Premium, Apple handles the payment. We use RevenueCat to check whether a subscription is active. It receives an anonymous ID, not a name or email address.</li>
+        <li>We do not sell or share personal information.</li>
       </ul>
     </div>
 
-    <h2>1. Wer wir sind</h2>
-    <p>Math Ace Kids („wir“) ist eine Lern-App für Mathematik in der Primarschule. Fragen zu dieser Erklärung oder zu deinen Daten beantworten wir gern unter <a href="mailto:support.acemath@proton.me">support.acemath@proton.me</a>.</p>
-    <p>Diese Erklärung gilt für die App Math Ace Kids (auf Englisch Maths Ace Kids) und für diese Website.</p>
+    <h2>1. Who we are</h2>
+    <p>Maths Ace Kids (“we”, “us”) is a maths learning app for primary school children. If you have questions about this policy or your data, contact us at <a href="mailto:support.acemath@proton.me">support.acemath@proton.me</a>.</p>
+    <p>This policy applies to the Maths Ace Kids app (also called Math Ace Kids in German) and this website.</p>
 
-    <h2>2. Daten auf deinem Gerät</h2>
-    <p>Damit die App funktioniert, speichert sie folgende Angaben ausschliesslich auf deinem Gerät. Sie werden weder an uns noch an andere übermittelt:</p>
+    <h2>2. Information stored on your device</h2>
+    <p>To work, the app saves the following on your device only. It is not sent to us or to anyone else:</p>
     <ul>
-      <li>den Lernstand, zum Beispiel angeschaute Lernkarten, gelöste Aufgaben, Ergebnisse der Selbsttests und erledigte Probeprüfungen</li>
-      <li>einen angefangenen Selbsttest, damit dein Kind später weitermachen kann</li>
-      <li>Einstellungen wie Sprache, Region und Uhrzeit der täglichen Erinnerung</li>
-      <li>einen freiwilligen Vornamen für das Profil</li>
-      <li>ein freiwilliges Profilbild (siehe Abschnitt 4)</li>
+      <li>learning progress, such as which flashcards were viewed, tasks solved, self-test scores and practice exams marked as done</li>
+      <li>an unfinished self-test, so your child can carry on later</li>
+      <li>settings, such as language, region (UK or USA/Canada/Australia) and daily reminder time</li>
+      <li>an optional first name for the profile</li>
+      <li>an optional profile picture (see section 4)</li>
     </ul>
-    <p>Diese Angaben bleiben auf dem Gerät, bis die App gelöscht wird.</p>
+    <p>This information stays on the device until the app is deleted.</p>
 
-    <h2>3. Was wir nicht erheben</h2>
-    <p>Wir fragen nicht nach Namen, E-Mail-Adressen, Telefonnummern, Standort, Kontakten, Fotos (ausser dem von dir gewählten), Werbe-IDs oder Nutzungsstatistiken und erheben sie auch nicht. Die App enthält keine Werbung und kein Tracking durch Dritte.</p>
+    <h2>3. Information we do not collect</h2>
+    <p>We do not ask for or collect names, email addresses, phone numbers, location, contacts, photos (other than the one you choose), advertising identifiers or usage analytics. The app contains no advertising and no third-party tracking.</p>
 
-    <h2>4. Fotos</h2>
-    <p>Wenn du ein Profilbild wählst, fragt die App um Erlaubnis, deine Fotomediathek zu öffnen. Verwendet wird nur das eine Foto, das du auswählst. Es wird verkleinert und in der App auf deinem Gerät gespeichert. Es wird nie hochgeladen. Du kannst die Erlaubnis ablehnen und die App ohne Foto nutzen.</p>
+    <h2>4. Photos</h2>
+    <p>If you choose a profile picture, the app asks for permission to open your photo library. Only the single photo you pick is used. It is shrunk and saved inside the app on your device. It is never uploaded. You can say no to the permission and use the app without a photo.</p>
 
-    <h2>5. Erinnerungen</h2>
-    <p>Wenn du die tägliche Erinnerung einschaltest, wird sie direkt auf dem Gerät über die Mitteilungen des Telefons geplant. Dabei werden keine Daten an einen Server gesendet.</p>
+    <h2>5. Reminders</h2>
+    <p>If you switch on daily reminders, the reminder is scheduled on the device itself using the phone’s own notification system. No information is sent to a server.</p>
 
-    <h2>6. Käufe und Abos</h2>
-    <p>Premium wird über den App Store von Apple gekauft. Apple wickelt die Zahlung ab. Wir erhalten nie deine Zahlungsdaten, deinen Namen oder deine E-Mail-Adresse. Die Datenschutzerklärung von Apple findest du unter <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
-    <p>Um zu prüfen, ob ein Abo aktiv ist, und um Käufe wiederherzustellen, verwendet die App <strong>RevenueCat</strong> (RevenueCat, Inc., USA). RevenueCat erhält:</p>
+    <h2>6. Purchases and subscriptions</h2>
+    <p>Premium is bought through Apple’s App Store. Apple processes the payment. We never receive your payment details, name or email address. Apple’s privacy policy is at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+    <p>To check whether a subscription is active and to restore purchases, the app uses <strong>RevenueCat</strong> (RevenueCat, Inc., USA). RevenueCat receives:</p>
     <ul>
-      <li>eine zufällige, anonyme App-Benutzerkennung</li>
-      <li>Kauf- und Abo-Angaben von Apple (Produkt, Daten und Status)</li>
-      <li>technische Angaben, die für die Anfrage nötig sind, etwa App-Version, Gerätetyp, Betriebssystem und IP-Adresse</li>
+      <li>a random, anonymous app user ID</li>
+      <li>purchase and subscription details from Apple (product, dates and status)</li>
+      <li>technical information needed to answer the request, such as app version, device type, operating system and IP address</li>
     </ul>
-    <p>RevenueCat verarbeitet diese Daten in unserem Auftrag und nur, um den Abo-Dienst bereitzustellen. Die Datenschutzerklärung von RevenueCat findest du unter <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+    <p>RevenueCat processes this on our behalf only to provide the subscription service. Its privacy policy is at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
 
-    <h2>7. Drucken und Teilen</h2>
-    <p>Druckbare Tests und Prüfungen werden auf deinem Gerät als PDF erstellt. Sie werden nur gedruckt oder geteilt, wenn du das über die Druck- oder Teilen-Funktion deines Geräts selbst auswählst.</p>
+    <h2>7. Printing and sharing</h2>
+    <p>Printable tests and exams are created on your device as PDF files. They are only printed or shared if you choose to, using your device’s print or share options.</p>
 
-    <h2>8. Datenschutz bei Kindern</h2>
-    <p>Math Ace Kids ist für Kinder gemacht. Wir erheben wissentlich keine persönlichen Daten von Kindern. Die App hat keine Konten, keinen Chat, keine Werbung und keine Links zu sozialen Netzwerken. Für Käufe ist die Apple-ID der Kontoinhaberin oder des Kontoinhabers nötig. Eltern können Käufe mit „Kaufanfrage“ und der Bildschirmzeit freigeben.</p>
-    <p>Falls ein Kind uns persönliche Daten geschickt hat (zum Beispiel per E-Mail), melde dich bei uns – wir löschen sie.</p>
+    <h2>8. Children’s privacy</h2>
+    <p>Maths Ace Kids is made for children. We do not knowingly collect personal information from children. The app has no accounts, chat, adverts or links to social media. Purchases need the Apple ID of the account holder. Parents can use Apple’s “Ask to Buy” and Screen Time to approve purchases.</p>
+    <p>We aim to meet the requirements of children’s privacy laws, including the US Children’s Online Privacy Protection Act (COPPA) and the UK Age Appropriate Design Code. If you believe a child has sent us personal information (for example by email), contact us and we will delete it.</p>
 
-    <h2>9. Wie lange Daten gespeichert werden</h2>
-    <p>Alles, was auf dem Gerät gespeichert ist, wird mit dem Löschen der App entfernt. Abo-Angaben bewahren Apple und RevenueCat so lange auf, wie sie sie für den Kauf brauchen, nach ihren eigenen Richtlinien. E-Mails an uns bewahren wir nur so lange auf, wie es für die Antwort nötig ist.</p>
+    <h2>9. How long we keep information</h2>
+    <p>Everything stored on the device is deleted when you delete the app. Subscription records are kept by Apple and RevenueCat for as long as they need them for the purchase, under their own policies. Emails you send us are kept only as long as needed to answer your question.</p>
 
-    <h2>10. Deine Rechte</h2>
-    <p>Nach der Datenschutz-Grundverordnung (DSGVO) und dem Schweizer Datenschutzgesetz (DSG) hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Da wir fast keine persönlichen Daten haben, lassen sich die meisten Anliegen einfach durch Löschen der App erfüllen. Für Fragen zum anonymen RevenueCat-Eintrag deiner Käufe schreib uns eine E-Mail.</p>
-    <p>Du kannst dich ausserdem bei einer Datenschutzaufsichtsbehörde beschweren, in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB), in Deutschland bei der Landesdatenschutzbehörde deines Bundeslandes.</p>
+    <h2>10. Your rights</h2>
+    <p>Depending on where you live, you may have the right to ask what personal information we hold, to have it corrected or deleted, and to object to or limit how it is used. This includes rights under:</p>
+    <ul>
+      <li>the UK GDPR and Data Protection Act 2018</li>
+      <li>the EU GDPR and the Swiss Federal Act on Data Protection</li>
+      <li>US state laws such as the California Consumer Privacy Act</li>
+      <li>Canada’s PIPEDA and the Australian Privacy Act 1988</li>
+    </ul>
+    <p>Because we hold almost no personal information, most requests can be met simply by deleting the app. To ask about the anonymous RevenueCat record linked to your purchases, email us. You can also complain to your local data protection authority, for example the Information Commissioner’s Office (ICO) in the UK.</p>
 
-    <h2>11. Übermittlung ins Ausland</h2>
-    <p>RevenueCat und Apple können Abo-Daten in den USA und anderen Ländern verarbeiten. Sie verwenden dafür geeignete Garantien wie Standardvertragsklauseln.</p>
+    <h2>11. International transfers</h2>
+    <p>RevenueCat and Apple may process subscription data in the USA and other countries. Where this applies, they use appropriate safeguards such as standard contractual clauses.</p>
 
-    <h2>12. Sicherheit</h2>
-    <p>Die Daten auf dem Gerät sind durch die Sicherheit deines Geräts geschützt, etwa Code und Verschlüsselung. Die Verbindung zu RevenueCat ist verschlüsselt (HTTPS).</p>
+    <h2>12. Security</h2>
+    <p>Data on the device is protected by your device’s security, such as its passcode and encryption. Communication with RevenueCat uses encrypted connections (HTTPS).</p>
 
-    <h2>13. Änderungen</h2>
-    <p>Wenn sich ändert, wie die App Daten verwendet, passen wir diese Seite und das Datum oben an. Wichtige Änderungen erwähnen wir auch in den Update-Hinweisen der App.</p>
+    <h2>13. Changes to this policy</h2>
+    <p>If we change how the app uses data, we will update this page and the date at the top. Important changes will also be mentioned in the app’s update notes.</p>
 
-    <h2>14. Kontakt</h2>
-    <p>E-Mail: <a class="email" href="mailto:support.acemath@proton.me">support.acemath@proton.me</a></p>
+    <h2>14. Contact</h2>
+    <p>Email: <a class="email" href="mailto:support.acemath@proton.me">support.acemath@proton.me</a></p>
   </main>
 
   <footer class="site-footer">
     <div class="inner">
-      <span class="copy">© 2026 Math Ace Kids</span>
-      <a href="support.html">Hilfe</a>
-      <a href="privacy.html">Datenschutz</a>
-      <a href="terms.html">Nutzungsbedingungen</a>
+      <span class="copy">© 2026 Maths Ace Kids</span>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
       <a href="mailto:support.acemath@proton.me">support.acemath@proton.me</a>
     </div>
   </footer>
