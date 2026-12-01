@@ -46,7 +46,7 @@ a:hover { color: var(--ink); }
 
 /* header on the chalkboard */
 .site-header {
-  background: var(--chalkboard) url("images/grid.png") center / cover;
+  background: var(--chalkboard) url("grid.png") center / cover;
   color: var(--chalk);
 }
 
@@ -188,6 +188,18 @@ details p { margin: 8px 0 2px; }
   word-break: break-all;
 }
 
+/* topic pills in the app's topic colours, slightly see-through */
+.topics li { color: #ffffff; border: 1.5px solid rgba(255, 255, 255, 0.55); font-weight: 700; }
+.topics li.t1 { background: rgba(192, 98, 47, 0.85); }
+.topics li.t2 { background: rgba(47, 120, 181, 0.85); }
+.topics li.t3 { background: rgba(176, 132, 37, 0.85); }
+.topics li.t4 { background: rgba(106, 91, 192, 0.85); }
+.topics li.t5 { background: rgba(194, 59, 78, 0.85); }
+.topics li.t6 { background: rgba(28, 144, 150, 0.85); }
+.topics li.t7 { background: rgba(148, 112, 79, 0.85); }
+.topics li.t8 { background: rgba(46, 139, 90, 0.85); }
+.topics li.t9 { background: rgba(168, 63, 132, 0.85); }
+
 /* footer */
 .site-footer {
   background: var(--chalkboard);
@@ -212,7 +224,7 @@ details p { margin: 8px 0 2px; }
 }
 
 </style>
-  <link rel="alternate" hreflang="de" href="de/index.html">
+  <link rel="alternate" hreflang="de" href="de-index.html">
 </head>
 <body>
   <header class="site-header">
@@ -222,13 +234,13 @@ details p { margin: 8px 0 2px; }
       <a class="link" href="support.html">Support</a>
       <a class="link" href="privacy.html">Privacy</a>
       <a class="link" href="terms.html">Terms</a>
-      <a class="lang" href="de/index.html" lang="de">Deutsch</a>
+      <a class="lang" href="de-index.html" lang="de">Deutsch</a>
     </nav>
     <div class="hero">
       <h1>Maths Ace Kids</h1>
       <p class="tagline">Get ahead in primary school – ready for secondary school. Maths practice for Years 5 and 6, with pictures, games and clear worked solutions.</p>
       <a class="button" href="https://apps.apple.com/app/id6823651708">Download on the App Store</a>
-      <img src="images/hero.png" alt="Chalkboard drawings: a set square, a fraction, a ruler, a protractor and a number line">
+      <img src="hero.png" alt="Chalkboard drawings: a set square, a fraction, a ruler, a protractor and a number line">
     </div>
   </header>
 
@@ -237,7 +249,7 @@ details p { margin: 8px 0 2px; }
     <div class="features">
       <div class="feature">
         <h3>Flashcards</h3>
-        <p>Tap to flip: the question on the front, the answer, a worked solution and a picture on the back.</p>
+        <p>Tap to flip: the question on the front, the answer and a worked solution on the back – many with a picture.</p>
       </div>
       <div class="feature">
         <h3>Practice tasks</h3>
@@ -263,15 +275,15 @@ details p { margin: 8px 0 2px; }
 
     <h2>Topics</h2>
     <ul class="topics">
-      <li>Basics</li>
-      <li>Arithmetic &amp; numbers</li>
-      <li>Fractions &amp; decimals</li>
-      <li>Measures &amp; units</li>
-      <li>Geometry</li>
-      <li>Data &amp; chance</li>
-      <li>Word problems</li>
-      <li>Proportionality</li>
-      <li>Puzzles &amp; patterns</li>
+      <li class="t1">Basics</li>
+      <li class="t2">Arithmetic &amp; numbers</li>
+      <li class="t3">Fractions &amp; decimals</li>
+      <li class="t4">Measures &amp; units</li>
+      <li class="t5">Geometry</li>
+      <li class="t6">Data &amp; chance</li>
+      <li class="t7">Word problems</li>
+      <li class="t8">Proportionality</li>
+      <li class="t9">Puzzles &amp; patterns</li>
     </ul>
 
     <h2>English and German</h2>
